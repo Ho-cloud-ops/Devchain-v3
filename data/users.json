@@ -13,5 +13,17 @@
     "salt": "07aa7eccf10a539b0520b6cf0764d92c",
     "hash": "c71b978f06947f17605575012254b5fd7c3d26036b708d56f61a5c5f28e9611b617fd766390687dfb5c12c99ff856450aaf044a2a2efb15ee88326514f3f9507",
     "createdAt": "2026-12-07T15:01:53.850Z"
+  },
+  "kossi ": {
+    "salt": "753eba263036969823e12f82d97a806d",
+    "hash": "2f1bc2225e8b4e61dd508b722e68902d395d427c3fe77c0b7a3814d83e4732495ec4bbc6069ab350d3509ea6273eae15d6aa741495779147ed48967704a89eb1",
+    "createdAt": "2026-12-08T10:41:14.258Z",
+    "role": "developer"
+  },
+  "ui_indigo_95290": {
+    "salt": "cc798897d80aa57286ccccec66eb7287",
+    "hash": "d1f0d52c3aed786c02aefbec35a1d5dd7cca6053c08e891a371f6117cc55b29b5b028b53df73bf38ef291af5fa4295b2cfad71e13609fff1a4fc5a7bce44bc58",
+    "createdAt": "2026-12-08T10:44:55.769Z",
+    "role": "developer"
   }
 }
